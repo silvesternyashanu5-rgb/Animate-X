@@ -1,0 +1,6 @@
+{
+  "name": "Animate X",
+  "description": "Free, zero-watermark mobile-first 2D frame-by-frame flipbook animation studio with unlimited layers, onion skinning, audio waveform sync, and offline-first Google cloud sync.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
